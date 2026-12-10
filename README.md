@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/plex-blue?ref=github)
 
-![Plex Blue template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2099a-3b28-761f-8fe9-da5723389868/1796353296008.webp)
+![Plex Blue](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2099a-3b28-761f-8fe9-da5723389868/1796353296008.webp)
 
 [Download the sample PDF](plex-blue.pdf)
 
