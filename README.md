@@ -16,6 +16,14 @@ A clean, readable resume with a large bold blue name, a two-column contact block
 
 No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+A clean, readable resume with a large bold blue name, a two-column contact block and bold-italic blue section titles over thin rules.
+
+## Keywords
+
+Plex Blue resume template, Plex Blue resume, US Letter resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
